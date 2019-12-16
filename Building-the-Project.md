@@ -15,7 +15,7 @@ Make sure the MunitionDetonationAgent/MunitionDetonationAgent.gradle and TS_Muni
 and replacing them with Pitch dependencies: 
 ![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
 
- - It is important to copy and paste the TS/RuntimeConfig files to the IVCT\_Framework RuntimeConfig folder without overwriting.
+ - It is important to copy and paste the TS/IVCT_Runtime contents to the IVCT_Framework/RuntimeConfig folder without overwriting.
  - The contents of TS\_MunitionDetonationIntegrityChecker/build/install/TS\_MunitionDetonationIntegrityChecker/ folder need to be copied into IVCT\_Framework\_RuntimeConfig/TestSuites/
  - Then set the rtiHostName in IVCT’s RuntimeConfig/MunitionDetonationAgent/TS_MunitionDetonationIntegrityChecker/TcParam.json
  - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/MunitionDetonationAgent/resources/config/config.properties must be set with proper values.
