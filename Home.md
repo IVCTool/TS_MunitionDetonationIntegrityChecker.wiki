@@ -7,7 +7,7 @@ Contains the SiSuT project. The list of munition detonations to be published com
 This project contains dependencies to the model-encoders project.
 
 ## RuntimeConfig
-The folder RuntimeConfig contains the required configuration to run the testcase using the IVCT test runner. "Installing" the capabilities of this TestSuite is done by compiling and building the project and copying the resulting compiled files to the IVCT_Framework RuntimeConfig folder. The copied tests then become available for startup through the TestEngine when the proper configurations files (as .json) are also copied to the RuntimeConfig.
+The folder RuntimeConfig contains the required configuration to run the testcase using the IVCT test runner. "Installing" the capabilities of this TestSuite is done by compiling and building the project and copying the resulting compiled files to the IVCT_Framework RuntimeConfig folder. The copied tests then become available for startup through the TestEngine when the proper configuration files (as .json) are also copied to the RuntimeConfig.
 More information on this subject can be found in the wiki (https://github.com/MSG134/IVCT_Runtime/wiki)
 
 ## TS_MunitionDetonationIntegrityChecker
